@@ -1,0 +1,25 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'fabric-orderer'
+    static_configs:
+      - targets: ['orderer.example.com:8443']
+    tls_config:
+      insecure_skip_verify: true
+
+  - job_name: 'fabric-peer0'
+    static_configs:
+      - targets: ['peer0.org1.example.com:9443']
+    tls_config:
+      insecure_skip_verify: true
+
+  - job_name: 'fabric-peer1'
+    static_configs:
+      - targets: ['peer1.org1.example.com:9444']
+    tls_config:
+      insecure_skip_verify: true
+
+  - job_name: 'couchdb'
+    static_configs:
+      - targets: ['couchdb0:5984', 'couchdb1:5984']

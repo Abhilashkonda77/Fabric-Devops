@@ -1,0 +1,8 @@
+bin/
+builders/
+crypto-config/
+channel-artifacts/
+vendor/
+data/
+*.tar.gz
+.DS_Store
